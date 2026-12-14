@@ -79,7 +79,7 @@
 		"@react-email/img": "0.0.12",
 		"@react-email/link": "0.0.13",
 		"@react-email/preview": "0.0.14",
-		"@react-email/render": "2.3.1",
+		"@react-email/render": "2.3.2",
 		"@react-email/section": "0.0.17",
 		"@react-email/tailwind": "2.0.7",
 		"@react-email/text": "0.1.6",
@@ -181,7 +181,7 @@
 		"msw": "^3.0.0",
 		"open-cli": "^9.0.0",
 		"postcss": "^8.4.28",
-		"react-email": "6.11.19",
+		"react-email": "6.11.20",
 		"semantic-release": "^26.0.0",
 		"start-server-and-test": "^3.0.0",
 		"ts-node": "^10.9.1",
@@ -202,5 +202,5 @@
 			"biome check --write"
 		]
 	},
-	"version": "2.0.117"
+	"version": "2.0.118"
 }
