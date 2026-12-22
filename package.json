@@ -153,11 +153,11 @@
 		"@biomejs/biome": "2.6.11",
 		"@faker-js/faker": "^10.0.0",
 		"@semantic-release/changelog": "8.0.0",
-		"@semantic-release/commit-analyzer": "^13.0.0",
+		"@semantic-release/commit-analyzer": "^14.0.0",
 		"@semantic-release/exec": "8.0.1",
 		"@semantic-release/git": "12.0.0",
 		"@semantic-release/github": "^13.0.0",
-		"@semantic-release/npm": "^13.0.0",
+		"@semantic-release/npm": "^14.0.0",
 		"@semantic-release/release-notes-generator": "^15.0.0",
 		"@testing-library/cypress": "^10.0.0",
 		"@testing-library/jest-dom": "^8.0.0",
@@ -202,5 +202,5 @@
 			"biome check --write"
 		]
 	},
-	"version": "2.0.124"
+	"version": "2.0.125"
 }
