@@ -1,6 +1,13 @@
 const ref = process.env.GITHUB_REF;
 const branch = ref.split("/").pop();
 
+// Renovate historically wrote `fix(deps) ...` without the conventional colon.
+// Keep accepting that form so already-merged dependency commits still release.
+const parserOpts = {
+	headerPattern: /^(\w+)(?:\((.*)\))?!?:? (.*)$/,
+	breakingHeaderPattern: /^(\w+)(?:\((.*)\))?!: (.*)$/,
+};
+
 const config = {
 	branches: [
 		"master",
@@ -8,8 +15,8 @@ const config = {
 		{ name: "alpha", prerelease: true },
 	],
 	plugins: [
-		"@semantic-release/commit-analyzer",
-		"@semantic-release/release-notes-generator",
+		["@semantic-release/commit-analyzer", { parserOpts }],
+		["@semantic-release/release-notes-generator", { parserOpts }],
 		[
 			"@semantic-release/npm",
 			{
