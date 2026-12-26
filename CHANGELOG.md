@@ -1,3 +1,28 @@
+## [1.46.2](https://github.com/atlas-bi/System/compare/v1.46.1...v1.46.2) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** Update all non-major dependencies ([#305](https://github.com/atlas-bi/System/issues/305)) ([c561bf3](https://github.com/atlas-bi/System/commit/c561bf36cdbf4bc4abc09304988ba1a731a61475))
+* **deps:** Update all non-major dependencies ([#308](https://github.com/atlas-bi/System/issues/308)) ([abc292e](https://github.com/atlas-bi/System/commit/abc292e01e47bdd41a4492ddb6fa23df23e07a0b))
+* **deps:** Update all non-major dependencies ([#313](https://github.com/atlas-bi/System/issues/313)) ([a983491](https://github.com/atlas-bi/System/commit/a9834914e576e9e0eb5ecda07c7d4573d509481b))
+* **deps:** Update all non-major dependencies ([#315](https://github.com/atlas-bi/System/issues/315)) ([4252cb9](https://github.com/atlas-bi/System/commit/4252cb9eb420e4e97cc3774ab57b927de538ac5b))
+* **deps:** Update all non-major dependencies ([#317](https://github.com/atlas-bi/System/issues/317)) ([655b9b7](https://github.com/atlas-bi/System/commit/655b9b77a6de4b0a62b4c8dc1de8f23d717c469a))
+* **deps:** Update all non-major dependencies ([#319](https://github.com/atlas-bi/System/issues/319)) ([fef07c7](https://github.com/atlas-bi/System/commit/fef07c71211971c83d3f08f515a83bece9a57195))
+* **deps:** Update dependency @biomejs/biome to v2.6.10 ([#312](https://github.com/atlas-bi/System/issues/312)) ([22ced64](https://github.com/atlas-bi/System/commit/22ced64e9937d68eb217be9fab1809ea6b8a44f7))
+* **deps:** Update dependency @biomejs/biome to v2.6.11 ([#320](https://github.com/atlas-bi/System/issues/320)) ([7e0b937](https://github.com/atlas-bi/System/commit/7e0b937b53d6509fe34fd3ed19b2893a7deccdfd))
+* **deps:** Update dependency @biomejs/biome to v2.6.9 ([#304](https://github.com/atlas-bi/System/issues/304)) ([38f83f0](https://github.com/atlas-bi/System/commit/38f83f0fbf7c9d55a9d2f431ef34eb56216c61ce))
+* **deps:** Update dependency @semantic-release/git to v12 ([#322](https://github.com/atlas-bi/System/issues/322)) ([dc577f8](https://github.com/atlas-bi/System/commit/dc577f80008d94a24a7c727b544b24ed5171e97c))
+* **deps:** Update dependency @semantic-release/github to v13 ([#323](https://github.com/atlas-bi/System/issues/323)) ([f5a10fe](https://github.com/atlas-bi/System/commit/f5a10fe5423d7be8702f13b4824b52a875573dbd))
+* **deps:** Update dependency @semantic-release/release-notes-generator to v15 ([#324](https://github.com/atlas-bi/System/issues/324)) ([c587e60](https://github.com/atlas-bi/System/commit/c587e60e904ce67157324512dfb17b3fcf100d82))
+* **deps:** Update dependency cz-conventional-changelog to v4 ([#309](https://github.com/atlas-bi/System/issues/309)) ([5a5537a](https://github.com/atlas-bi/System/commit/5a5537af86b5bb4e1f8d0f69ba5a6ad1a7167dca))
+* **deps:** Update dependency cz-conventional-changelog to v5 ([#314](https://github.com/atlas-bi/System/issues/314)) ([282df77](https://github.com/atlas-bi/System/commit/282df77942de0ae105ce0b70596354b719c3e150))
+* **deps:** Update dependency cz-conventional-changelog to v6 ([#316](https://github.com/atlas-bi/System/issues/316)) ([24e9751](https://github.com/atlas-bi/System/commit/24e9751dbf557d9487ff95d5960df6cd4efbf4c0))
+* **deps:** Update dependency react-chartjs-2 to v6 ([6e4052e](https://github.com/atlas-bi/System/commit/6e4052e81458e69d7ca4e8d8a25c28ed1666822e))
+* **deps:** Update dependency remix-utils to v11 ([28fe238](https://github.com/atlas-bi/System/commit/28fe2380c2236f295a59872bf0a4992fa209c073))
+* **deps:** Update semantic-release monorepo to v14 ([#327](https://github.com/atlas-bi/System/issues/327)) ([d8fb195](https://github.com/atlas-bi/System/commit/d8fb195b3986022983502111d90dba12948c7751))
+* **deps:** Update semantic-release monorepo to v8 ([#326](https://github.com/atlas-bi/System/issues/326)) ([8ee5e8d](https://github.com/atlas-bi/System/commit/8ee5e8d32ed72941934e6edd568a0ddc1718ce02))
+* **release:** pick up renovate dependency commits ([f5e737b](https://github.com/atlas-bi/System/commit/f5e737b3993321bb471fce610cc6c4dc3ddfead0))
+
 ## [1.46.1](https://github.com/atlas-bi/System/compare/v1.46.0...v1.46.1) (2026-11-24)
 
 ### Bug Fixes
