@@ -11,7 +11,7 @@
 	],
 	"baseBranchPatterns": ["dev"],
 	"bumpVersion": "patch",
-	"commitMessagePrefix": "fix(deps)",
+	"commitMessagePrefix": "fix(deps):",
 	"labels": ["maintenance", "renovate"],
 	"packageRules": [
 		{
